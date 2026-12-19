@@ -1,0 +1,6 @@
+Flask==3.0.3
+Flask-SQLAlchemy==3.1.1
+SQLAlchemy==2.0.36
+Flask-Cors==4.0.1
+itsdangerous==2.2.0
+pytest==8.3.3
